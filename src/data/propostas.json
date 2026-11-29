@@ -148,5 +148,15 @@
     "PreçoInvestimentoInicial": "495",
     "OrçamentoAdsMensal": "180",
     "ValidadeProposta": "7"
+  },
+  {
+    "slug": "ndco2p73xh3y",
+    "nome": "Maria",
+    "validade": "2026-12-12T23:59:59",
+    "textoIntroducao": "",
+    "textoInvestimentoInicial": "",
+    "PreçoInvestimentoInicial": "495",
+    "OrçamentoAdsMensal": "180",
+    "ValidadeProposta": "7"
   }
 ]
